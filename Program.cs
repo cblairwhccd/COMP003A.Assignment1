@@ -27,6 +27,21 @@ class Program
         "a single bacterium", "the Sun, if it had proportionally sized legs",
     };
 
+    private static string[] _myThings =
+    {
+        "an NES",
+        "a Super NES",
+        "a Nintendo 64",
+        "a Wii",
+        "a Nintendo Switch",
+        "a DSi",
+        "a 3DS, though it no longer works",
+        "more than one CRT television",
+        "a tape deck",
+        "a typewriter",
+        "an assortment of various physical media without the hardware to read most of it",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -39,6 +54,12 @@ class Program
         {
             /* Alternate between taller and shorter */
             facts[10+i] = $"I am {((i&1) == 0 ? "taller than" : "not quite as tall as")} {_heightThings[i]}.";
+        }
+        
+        /* Facts 21-30 */
+        for (int i = 0; i < _myThings.Length; i++)
+        {
+            facts[20+i] = $"I own {_myThings[i]}.";
         }
         
         /* Print facts */
