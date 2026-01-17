@@ -78,6 +78,21 @@ class Program
         "The Hunger Games",
     };
     
+    /* Facts 51-60 */
+    private static string[] _foods =
+    {
+        "ceviche",
+        "sushi",
+        "takoyaki",
+        "poutine",
+        "anpan",
+        "dorayaki",
+        "daifukumochi",
+        "katsudon",
+        "udon",
+        "cannoli",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -110,6 +125,11 @@ class Program
             facts[40+i] = $"I {(i < 9 ? "have" : "have not")} watched {_movies[i]}.";
         }
         
+        /* Facts 51-60 */
+        for (int i = 0; i < _foods.Length; i++)
+        {
+            facts[40+i] = $"I {(i != 3 ? "have" : "have not")} tried {_foods[i]}.";
+        }
         
         /* Print facts */
         Console.WriteLine($"{facts.Length} Things About Me");
