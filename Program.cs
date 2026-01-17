@@ -31,7 +31,6 @@ class Program
     {
         "an NES",
         "a Super NES",
-        "a Nintendo 64",
         "a Wii",
         "a Nintendo Switch",
         "a DSi",
