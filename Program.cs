@@ -128,7 +128,7 @@ class Program
         /* Facts 51-60 */
         for (int i = 0; i < _foods.Length; i++)
         {
-            facts[40+i] = $"I {(i != 3 ? "have" : "have not")} tried {_foods[i]}.";
+            facts[50+i] = $"I {(i != 3 ? "have" : "have not")} tried {_foods[i]}.";
         }
         
         /* Print facts */
