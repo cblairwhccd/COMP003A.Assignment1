@@ -63,6 +63,21 @@ class Program
         false, true, true, true, true,
     };
     
+    /* Facts 41-50 */
+    private static string[] _movies =
+    {
+        "Back to the Future",
+        "Die Hard",
+        "The Matrix",
+        "Everything Everywhere All at Once",
+        "SpongeBob",
+        "Phineas and Ferb",
+        "DanDaDan",
+        "CITY: the Animation",
+        "Girls' Last Tour",
+        "The Hunger Games",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -88,6 +103,13 @@ class Program
         {
             facts[30+i] = $"I {(_gamesStatus[i] ? "have" : "have not")} played {_games[i]}.";
         }
+        
+        /* Facts 41-50 */
+        for (int i = 0; i < _movies.Length; i++)
+        {
+            facts[40+i] = $"I {(i < 9 ? "have" : "have not")} watched {_movies[i]}.";
+        }
+        
         
         /* Print facts */
         Console.WriteLine($"{facts.Length} Things About Me");
