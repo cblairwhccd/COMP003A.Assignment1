@@ -41,6 +41,25 @@ class Program
         "a typewriter",
         "an assortment of various physical media without the hardware to read most of it",
     };
+
+    private static string[] _games =
+    {
+        "Super Mario World",
+        "Minecraft",
+        "Roblox",
+        "Terraria (but only a little bit)",
+        "Factorio",
+        "Fortnite",
+        "The Legend of Zelda (NES)",
+        "Monopoly",
+        "Tennis",
+        "UNO on DirecTV",
+    };
+    private static bool[] _gamesStatus =
+    {
+        true, true, false, true, false,
+        false, true, true, true, true,
+    };
     
     static void Main()
     {
@@ -60,6 +79,12 @@ class Program
         for (int i = 0; i < _myThings.Length; i++)
         {
             facts[20+i] = $"I own {_myThings[i]}.";
+        }
+        
+        /* Facts 31-40 */
+        for (int i = 0; i < _heightThings.Length; i++)
+        {
+            facts[30+i] = $"I {(_gamesStatus[i] ? "have" : "have not")} played {_games[i]}.";
         }
         
         /* Print facts */
