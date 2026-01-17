@@ -108,6 +108,21 @@ class Program
         "Bocchi the Rock Comic Anthology",
     };
     
+    /* Facts 71-80 */
+    private static string[] _inventions =
+    {
+        "a TV remote hardware emulator",
+        "a custom video game device",
+        "a Famicom Keyboard to USB adapter",
+        "an NES/SNES controller to USB adapter",
+        "a N64 controller to USB adapter",
+        "a USB to N64 controller adapter",
+        "a Transfer Pak hardware emulator",
+        "a USB mouse to N64 mouse adapter",
+        "a USB mouse to SNES mouse adapter",
+        "a completely programmable universal remote",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -152,6 +167,12 @@ class Program
             facts[60+i] = $"I have {(i < 7 ? "read" : "yet to read")} {_books[i]}.";
         }
         
+        /* Facts 71-80 */
+        for (int i = 0; i < _inventions.Length; i++)
+        {
+            facts[70+i] = $"I have {(i < 8 ? "made" : "yet to make")} {_inventions[i]}.";
+        }
+
         /* Print facts */
         Console.WriteLine($"{facts.Length} Things About Me");
         for (int i = 0; i < facts.Length; i++)
