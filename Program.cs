@@ -2,7 +2,7 @@
 
 class Program
 {
-    static string[] facts =
+    private static string[] _topFacts =
     {
         /* 1 - 10 */
         "My favorite color is blue.",
@@ -16,8 +16,32 @@ class Program
         "My favorite video game is Kirby Super Star.",
         "My favorite snack is dorayaki.",
     };
+
+    private static string[] _heightThings =
+    {
+        /* taller, shorter */
+        "my sister", "my father",
+        "Jack Black", "LeBron James",
+        "a cat", "General Sherman, the largest tree in the world",
+        "my ant", "my house",
+        "a single bacterium", "the Sun, if it had proportionally sized legs",
+    };
+
     static void Main()
     {
+        var facts = new string[100];
+
+        /* Facts 1-10 */
+        _topFacts.CopyTo(facts);
+        
+        /* Facts 11-20 */
+        for (int i = 0; i < _heightThings.Length; i++)
+        {
+            /* Alternate between taller and shorter */
+            facts[10+i] = $"I am {((i&1) == 0 ? "taller than" : "not quite as tall as")} {_heightThings[i]}.";
+        }
+        
+        /* Print facts */
         Console.WriteLine($"{facts.Length} Things About Me");
         for (int i = 0; i < facts.Length; i++)
         {
