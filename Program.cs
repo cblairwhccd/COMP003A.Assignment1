@@ -123,6 +123,21 @@ class Program
         "a completely programmable universal remote",
     };
     
+    /* Facts 81-90 */
+    private static string[] _skills =
+    {
+        "bake cookies",
+        "make scrambled eggs",
+        "make an omelette",
+        "solder",
+        "design PCBs",
+        "write a basic kernel",
+        "sometimes win at Monopoly",
+        "solder at a microscopic level",
+        "train your dragon",
+        "discover something which does not exist",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -172,7 +187,13 @@ class Program
         {
             facts[70+i] = $"I have {(i < 8 ? "made" : "yet to make")} {_inventions[i]}.";
         }
-
+        
+        /* Facts 81-90 */
+        for (int i = 0; i < _skills.Length; i++)
+        {
+            facts[80+i] = $"I {(i < 7 ? "can" : "cannot")} {_skills[i]}.";
+        }
+        
         /* Print facts */
         Console.WriteLine($"{facts.Length} Things About Me");
         for (int i = 0; i < facts.Length; i++)
