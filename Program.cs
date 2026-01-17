@@ -4,7 +4,17 @@ class Program
 {
     static string[] facts =
     {
-        "test", /* temporary */
+        /* 1 - 10 */
+        "My favorite color is blue.",
+        "I play guitar and bass guitar.",
+        "I write with my left hand, but am right-handed for most other things.",
+        "My favorite foods include enchiladas, ceviche (de pescado) and takoyaki.",
+        "My favorite school subject is mathematics.",
+        "I have been programming for over 10 years.",
+        "My current favorite anime is CITY: the Animation.",
+        "I own several retro video game consoles, including the Nintendo 64.",
+        "My favorite video game is Kirby Super Star.",
+        "My favorite snack is dorayaki.",
     };
     static void Main()
     {
