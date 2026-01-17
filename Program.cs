@@ -93,6 +93,21 @@ class Program
         "cannoli",
     };
     
+    /* Facts 61-70 */
+    private static string[] _books =
+    {
+        "The Hunger Games",
+        "Perfume: The Story of a Murderer",
+        "Bocchi the Rock",
+        "Azumanga Daioh",
+        "Nichijou",
+        "1984",
+        "Fahrenheit 451",
+        "Invisible Man",
+        "Maus",
+        "Bocchi the Rock Comic Anthology",
+    };
+    
     static void Main()
     {
         var facts = new string[100];
@@ -129,6 +144,12 @@ class Program
         for (int i = 0; i < _foods.Length; i++)
         {
             facts[50+i] = $"I {(i != 3 ? "have" : "have not")} tried {_foods[i]}.";
+        }
+        
+        /* Facts 61-70 */
+        for (int i = 0; i < _books.Length; i++)
+        {
+            facts[60+i] = $"I have {(i < 7 ? "read" : "yet to read")} {_books[i]}.";
         }
         
         /* Print facts */
