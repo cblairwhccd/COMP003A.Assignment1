@@ -2,9 +2,9 @@
 
 class Program
 {
+    /* Facts 1-10 */
     private static string[] _topFacts =
     {
-        /* 1 - 10 */
         "My favorite color is blue.",
         "I play guitar and bass guitar.",
         "I write with my left hand, but am right-handed for most other things.",
@@ -17,6 +17,7 @@ class Program
         "My favorite snack is dorayaki.",
     };
 
+    /* Facts 11-20 */
     private static string[] _heightThings =
     {
         /* taller, shorter */
@@ -27,6 +28,7 @@ class Program
         "a single bacterium", "the Sun, if it had proportionally sized legs",
     };
 
+    /* Facts 21-30 */
     private static string[] _myThings =
     {
         "an NES",
@@ -41,6 +43,7 @@ class Program
         "an assortment of various physical media without the hardware to read most of it",
     };
 
+    /* Facts 31-40 */
     private static string[] _games =
     {
         "Super Mario World",
